@@ -11,6 +11,7 @@ GOOGLE_CREDENTIALS_JSON = os.environ.get("GOOGLE_CREDENTIALS_JSON", "")
 CRON_SECRET = os.environ.get("CRON_SECRET", "shiv_cron_999")
 
 META_API_VERSION = "v22.0"
+GRAPH_API_VERSION = "v22.0"
 IST = timezone(timedelta(hours=5, minutes=30))
 
 # ==================== GURUKRIPA DEFAULT CONFIG ====================
