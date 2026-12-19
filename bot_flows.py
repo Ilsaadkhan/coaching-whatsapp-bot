@@ -13,10 +13,9 @@ user_sessions = {}
 
 
 def send_language_picker(to, cfg):
-    name = cfg["COACHING_NAME"]
-    body = (
-        f"Namaste! *{name}* mein aapka swagat hai.\n"
-        f"Kripya apni bhasha chunein / Please select your language:"
+    f"Namaste! *{cfg['COACHING_NAME']}* mein aapka swagat hai.\n"
+f"_{cfg.get('TAGLINE', 'Jahan Sapne Bante Hain Selection — JEE, NEET & NDA ka Bharosa, Gurukripa!')}_\n\n"
+"Kripya apni bhasha chunein / Please select your language:"
     )
     send_buttons(to, body, [
         ("lang_en", "English"),
