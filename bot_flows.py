@@ -40,7 +40,7 @@ def send_main_menu(to, lang, cfg):
         body = f"Namaste! Welcome to *{name}*.\nHow can we help you today?"
         btn_text = "Open Menu"
         rows = [
-            ("menu_fees", "Fees Structure", "Check SSC, Banking, Railway fees"),
+            ("menu_fees", "Fees Structure", "Check JEE, NEET, NDA"),
             ("menu_batch", "Batch & Timings", "New batch dates & class timings"),
             ("menu_brochure", "Brochure & Toppers", "Get PDF brochure & topper results"),
             ("menu_demo", "Book Free Demo", "Register for a free demo class"),
